@@ -36,7 +36,7 @@ import { AboutComponent } from './about.component';
               Ich entwickle digitale Lösungen, die Menschen wirklich weiterbringen.
             </h1>
             <p class="mt-6 max-w-2xl text-lg leading-relaxed text-gray-600 dark:text-gray-300">
-              Ich bin Sonja Waldenspuhl, Informatik-Studentin und Softwareentwicklerin. Hier zeige
+              Ich bin Sonja Waldenspuhl, selbstständige Softwareentwicklerin aus Kiel und Informatik-Studentin. Hier zeige
               ich, was ich kann, welche Leistungen ich anbiete und welche Projekte daraus entstehen.
             </p>
           </div>

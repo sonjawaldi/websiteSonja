@@ -112,10 +112,14 @@ const EN: Record<string, string> = {
   'Genau deshalb möchte ich Vereine und Organisationen in diesem Bereich mit meiner Arbeit unterstützen. Damit die Energie, die sonst in umständliche Technik oder veraltete Systeme fließt, wieder dort ankommt, wo sie hingehört: bei den Menschen, die diese Gemeinschaft brauchen.':
     'That is exactly why I want my work to support associations and organisations in this field, so energy otherwise spent on cumbersome technology or outdated systems can go where it belongs: to the people who need this community.',
   'für Vereine': 'for associations',
-  'Informatik-Studentin & Softwareentwicklerin': 'Computer science student & software developer',
+  'Softwareentwicklerin & Informatik-Studentin': 'Software developer & computer science student',
+  'Als selbstständige Softwareentwicklerin entwickle ich mit Kielstack Websites und Software für Unternehmen und unterstütze mit Vereinleicht Vereine dabei, ihre wichtige Arbeit digital sichtbar und leicht zugänglich zu machen. Mein Fokus liegt auf verständlichen, zuverlässigen Lösungen – bezahlbar, einfach zu pflegen und ohne unnötigen Fachjargon.':
+    'As a self-employed software developer, I build websites and software for businesses with Kielstack and, with Vereinleicht, help associations make their important work visible and easily accessible online. I focus on clear, reliable solutions – affordable, easy to maintain and without unnecessary jargon.',
+  'Ich bin Sonja Waldenspuhl, selbstständige Softwareentwicklerin aus Kiel und Informatik-Studentin. Hier zeige ich, was ich kann, welche Leistungen ich anbiete und welche Projekte daraus entstehen.':
+    'I am Sonja Waldenspuhl, a self-employed software developer from Kiel and computer science student. Here I show what I can do, the services I offer and the projects that come out of them.',
   'Hallo, ich bin': 'Hello, I am',
-  'Jahre alt, studiere Informatik an der CAU Kiel und arbeite nebenbei als Entwicklerin bei der REWE Digital GmbH.':
-    'years old, study computer science at Kiel University and work part-time as a developer at REWE Digital GmbH.',
+  'Jahre alt, studiere Informatik an der CAU Kiel und arbeite selbstständig als Softwareentwicklerin.':
+    'years old, study computer science at Kiel University and work as a self-employed software developer.',
   'Ich mag klare, nutzerfreundliche Lösungen – ob im Studium, im Job oder in eigenen Projekten. Technik soll Menschen helfen und Spaß machen. In meiner Freizeit singe ich gern und tanke dabei neue Energie und Inspiration.':
     'I like clear, user-friendly solutions – whether at university, at work or in my own projects. Technology should help people and be enjoyable. In my free time, I love singing and find new energy and inspiration in it.',
   'Ich engagiere mich ehrenamtlich – unter anderem habe ich an einer':

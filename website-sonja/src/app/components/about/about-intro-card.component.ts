@@ -16,15 +16,14 @@ import { Component, Input } from '@angular/core';
               <div class="h-px flex-grow bg-gray-100 dark:bg-white/5"></div>
             </div>
             <h2 class="text-lg md:text-xl font-bold text-gray-900 dark:text-white leading-tight">
-              Informatik-Studentin & Softwareentwicklerin
+              Softwareentwicklerin & Informatik-Studentin
             </h2>
           </div>
           <div class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed space-y-5">
             <p>
               Hallo, ich bin
               <span class="text-gray-900 dark:text-white font-semibold">Sonja Waldenspuhl</span>.
-              Ich bin {{ age }} Jahre alt, studiere Informatik an der CAU Kiel und arbeite nebenbei
-              als Entwicklerin bei der REWE Digital GmbH.
+              Ich bin {{ age }} Jahre alt, studiere Informatik an der CAU Kiel und arbeite selbstständig als Softwareentwicklerin.
             </p>
             <p>
               Ich mag klare, nutzerfreundliche Lösungen – ob im Studium, im Job oder in eigenen
@@ -36,10 +35,7 @@ import { Component, Input } from '@angular/core';
               der ESPKU teilgenommen und bin Mitglied der Fachschaft Informatik.
             </p>
             <p>
-              Als Softwareentwicklerin unterstütze ich Vereine dabei, ihre wichtige Arbeit digital
-              sichtbar und leicht zugänglich zu machen. Mein Fokus liegt auf verständlichen,
-              zuverlässigen Lösungen, die auch im ehrenamtlichen Alltag gut funktionieren –
-              bezahlbar, einfach zu pflegen und ohne unnötigen Fachjargon.
+              Als selbstständige Softwareentwicklerin entwickle ich mit Kielstack Websites und Software für Unternehmen und unterstütze mit Vereinleicht Vereine dabei, ihre wichtige Arbeit digital sichtbar und leicht zugänglich zu machen. Mein Fokus liegt auf verständlichen, zuverlässigen Lösungen – bezahlbar, einfach zu pflegen und ohne unnötigen Fachjargon.
             </p>
           </div>
         </div>
