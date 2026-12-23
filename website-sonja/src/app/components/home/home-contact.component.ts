@@ -29,12 +29,11 @@ import type { ContactPrefill } from './home-challenges.component';
               <h2
                 class="mt-5 max-w-xl text-3xl font-black leading-tight tracking-tight md:text-4xl"
               >
-                Lassen Sie uns Ihre Idee gemeinsam weiterentwickeln.
+                Erzählen Sie mir von Ihrer Idee.
               </h2>
               <p class="mt-4 max-w-xl text-sm leading-relaxed text-blue-100 md:text-base">
-                Sie haben eine Idee, ein konkretes Problem oder wissen noch nicht genau, wo Sie
-                anfangen sollen? Schreiben Sie mir – wir finden gemeinsam den passenden nächsten
-                Schritt.
+                Auch wenn noch nicht alles klar ist: Schreiben Sie mir einfach. Ich melde mich
+                persönlich, und wir finden zusammen den nächsten Schritt.
               </p>
               <ul
                 class="mt-8 grid gap-3 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3"
@@ -57,9 +56,7 @@ import type { ContactPrefill } from './home-challenges.component';
                 class="text-[10px] font-black uppercase tracking-[0.2em] text-blue-600 dark:text-blue-400"
                 >Direkter Kontakt</span
               >
-              <h3 class="mt-3 text-xl font-black tracking-tight">
-                Erzählen Sie mir von Ihrem Projekt.
-              </h3>
+              <h3 class="mt-3 text-xl font-black tracking-tight">So erreichen Sie mich</h3>
               <p class="mt-3 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
                 @if (contactFormEnabled) {
                   Öffnen Sie das Kontaktformular und senden Sie mir Ihre Anfrage in wenigen

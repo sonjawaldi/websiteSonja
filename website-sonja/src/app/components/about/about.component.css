@@ -14,7 +14,6 @@
   padding-block: clamp(3rem, 7vh, 6rem);
 }
 
-#motivation,
 #skills,
 #team {
   display: flex;

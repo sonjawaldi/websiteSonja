@@ -93,40 +93,52 @@ const EN: Record<string, string> = {
   Wartung: 'Maintenance',
   'Langfristige Betreuung und zuverlässiger Support.':
     'Long-term maintenance and reliable support.',
-  'Wie aus persönlicher Erfahrung eine hilfreiche digitale Lösung für Betroffene und Vereine entsteht.':
-    'How personal experience becomes a helpful digital solution for people affected and associations.',
+  'Wie aus eigener Erfahrung eine digitale Lösung entsteht, die anderen hilft.':
+    'How personal experience becomes a digital solution that helps others.',
   Praxisbeispiel: 'Case study',
   'Von Betroffenen für Betroffene': 'By people affected, for people affected',
-  'Das Portal macht Informationen rund um Phenylketonurie leichter zugänglich und bereitet komplexe Inhalte verständlich auf. Meine eigene PKU-Erfahrung fließt direkt in Konzeption und Bedienung ein.':
-    'The portal makes information about phenylketonuria easier to access and presents complex topics clearly. My own experience with PKU directly informs its concept and usability.',
+  'Das Portal macht Informationen rund um Phenylketonurie leichter zugänglich und bereitet komplexe Inhalte verständlich auf. Ich lebe selbst seit meiner Geburt mit PKU und weiß deshalb genau, worauf es dabei ankommt.':
+    'The portal makes information about phenylketonuria easier to access and presents complex topics clearly. I have lived with PKU since birth myself, so I know exactly what matters.',
   'Für Betroffene': 'For people affected',
   'Verständliche Informationen und einfache Nutzung': 'Clear information and easy use',
   'Für Vereine': 'For associations',
   'Digitales Wissen zugänglich vermitteln': 'Make digital knowledge accessible',
   'Projekt entdecken': 'Explore project',
   'Warum mir Vereinsarbeit am Herzen liegt': 'Why association work matters to me',
-  'Ich lebe seit meiner Geburt mit Phenylketonurie – einer seltenen Stoffwechselerkrankung, die den Alltag oft kompliziert macht, auch wenn man von außen nichts sieht. Es gibt Phasen, in denen man sich mit einer seltenen Erkrankung allein fühlt: wenn Ärzte die Krankheit kaum kennen, wenn Standardlösungen nicht passen oder wenn niemand in der Nähe genau weiß, wie es sich anfühlt.':
-    'I have lived with phenylketonuria since birth – a rare metabolic condition that often complicates daily life, even though it is invisible to others. There are times when living with a rare disease can feel lonely: when doctors barely know the condition, standard solutions do not fit, or nobody nearby truly understands what it feels like.',
-  'Was mir in diesen Momenten am meisten geholfen hat, war die Gemeinschaft. Der Austausch mit anderen Betroffenen und das Gefühl, verstanden zu werden, ohne alles erklären zu müssen, haben mir gezeigt, wie wichtig Vereine und Selbsthilfegruppen für Menschen mit seltenen Erkrankungen sind. Ein guter Verein ist mehr als eine Organisation. Er kann ein Anker sein, wenn andere Anker fehlen.':
-    'What helped me most in those moments was community. Connecting with others affected and feeling understood without having to explain everything showed me how important associations and support groups are for people with rare diseases. A good association is more than an organisation. It can be an anchor when other anchors are missing.',
-  'Genau deshalb möchte ich Vereine und Organisationen in diesem Bereich mit meiner Arbeit unterstützen. Damit die Energie, die sonst in umständliche Technik oder veraltete Systeme fließt, wieder dort ankommt, wo sie hingehört: bei den Menschen, die diese Gemeinschaft brauchen.':
-    'That is exactly why I want my work to support associations and organisations in this field, so energy otherwise spent on cumbersome technology or outdated systems can go where it belongs: to the people who need this community.',
   'für Vereine': 'for associations',
   'Softwareentwicklerin & Informatik-Studentin': 'Software developer & computer science student',
-  'Als selbstständige Softwareentwicklerin entwickle ich mit Kielstack Websites und Software für Unternehmen und unterstütze mit Vereinleicht Vereine dabei, ihre wichtige Arbeit digital sichtbar und leicht zugänglich zu machen. Mein Fokus liegt auf verständlichen, zuverlässigen Lösungen – bezahlbar, einfach zu pflegen und ohne unnötigen Fachjargon.':
-    'As a self-employed software developer, I build websites and software for businesses with Kielstack and, with Vereinleicht, help associations make their important work visible and easily accessible online. I focus on clear, reliable solutions – affordable, easy to maintain and without unnecessary jargon.',
-  'Ich bin Sonja Waldenspuhl, selbstständige Softwareentwicklerin aus Kiel und Informatik-Studentin. Hier zeige ich, was ich kann, welche Leistungen ich anbiete und welche Projekte daraus entstehen.':
-    'I am Sonja Waldenspuhl, a self-employed software developer from Kiel and computer science student. Here I show what I can do, the services I offer and the projects that come out of them.',
-  'Hallo, ich bin': 'Hello, I am',
-  'Jahre alt, studiere Informatik an der CAU Kiel und arbeite selbstständig als Softwareentwicklerin.':
-    'years old, study computer science at Kiel University and work as a self-employed software developer.',
-  'Ich mag klare, nutzerfreundliche Lösungen – ob im Studium, im Job oder in eigenen Projekten. Technik soll Menschen helfen und Spaß machen. In meiner Freizeit singe ich gern und tanke dabei neue Energie und Inspiration.':
-    'I like clear, user-friendly solutions – whether at university, at work or in my own projects. Technology should help people and be enjoyable. In my free time, I love singing and find new energy and inspiration in it.',
-  'Ich engagiere mich ehrenamtlich – unter anderem habe ich an einer':
-    'I volunteer as well – among other things, I took part in an',
-  'Podiumsdiskussion der ESPKU': 'ESPKU panel discussion',
-  'teilgenommen und bin Mitglied der Fachschaft Informatik.':
-    'and I am a member of the computer science student council.',
+  'Unternehmen oder Verein': 'Company or association',
+  'Schwarz auf weiß': 'In black and white',
+  'Angular-Zertifikat': 'Angular certificate',
+  'Angular ist die Technik, mit der ich moderne Websites und Webanwendungen baue.':
+    'Angular is the technology I use to build modern websites and web applications.',
+  'Auf der Bühne': 'On stage',
+  Podiumsdiskussion: 'Panel discussion',
+  'Mit auf dem Podium bei der E.S.PKU-Konferenz 2025.':
+    'On the panel at the 2025 E.S.PKU conference.',
+  'Was ich für Sie übernehme': 'What I take care of for you',
+  'Von der ersten Idee bis zur Betreuung nach dem Start: alles aus einer Hand und verständlich erklärt.':
+    'From the first idea to support after launch: everything from a single source and clearly explained.',
+  'Moderne, barrierearme Websites, die auf jedem Gerät gut aussehen und einfach zu bedienen sind.':
+    'Modern, accessible websites that look good on every device and are easy to use.',
+  'Woran ich arbeite': 'What I am working on',
+  'Meine eigenen Angebote und Projekte, von der Idee bis zum fertigen Produkt.':
+    'My own services and projects, from the idea to the finished product.',
+  'So erreichen Sie mich': 'How to reach me',
+  'Erzählen Sie mir von Ihrer Idee.': 'Tell me about your idea.',
+  'Auch wenn noch nicht alles klar ist: Schreiben Sie mir einfach. Ich melde mich persönlich, und wir finden zusammen den nächsten Schritt.':
+    'Even if not everything is clear yet, just write to me. I will reply personally, and together we will find the next step.',
+  'Moin, ich bin Sonja': 'Hi, I’m Sonja',
+  'Ich liebe es, Software und Websites zu entwickeln und dabei zuzusehen, wie aus einer Idee Schritt für Schritt etwas Fertiges wird.':
+    'I love developing software and websites and watching an idea turn into something finished, step by step.',
+  'Gelernt habe ich das nicht nur im Informatikstudium an der CAU Kiel, sondern auch in der Praxis: Vier Jahre lang habe ich als Werkstudentin bei REWE Digital Software entwickelt.':
+    'I learned this not only in my computer science degree at Kiel University but also on the job: for four years I developed software as a working student at REWE Digital.',
+  'Früher brauchte man für vieles ein ganzes Team. Mit KI schaffe ich das heute allein und deutlich schneller. Damit das Ergebnis auch wirklich gut wird, braucht es aber jemanden, der Software und Architektur versteht. Genau diese Verbindung bekommen Sie bei mir: mit Kielstack für Unternehmen und mit Vereinleicht für Vereine.':
+    'Many things used to take a whole team. With AI, I can now do them on my own and much faster. But for the result to be really good, it takes someone who understands software and architecture. That is exactly the combination you get with me: with Kielstack for businesses and with Vereinleicht for associations.',
+  'Wenn ich nicht entwickle, singe ich gern. Zu Hause warten zwei Katzen und ein Hund, gefühlt also ein ganzer Zoo.':
+    'When I am not coding, I love to sing. Two cats and a dog are waiting at home, so it feels like a whole zoo.',
+  'Als Softwareentwicklerin aus Kiel berate ich Unternehmen und Vereine, entwickle ihre Website oder Software und betreue sie auch danach. Sie bekommen alles aus einer Hand und müssen sich um die Technik nicht mehr kümmern.':
+    'As a software developer from Kiel, I advise businesses and associations, build their website or software and keep supporting them afterwards. You get everything from a single source and no longer have to worry about the technology.',
   'Als Softwareentwicklerin unterstütze ich Vereine dabei, ihre':
     'As a software developer, I help associations make their',
   'wichtige Arbeit digital sichtbar und leicht zugänglich zu machen. Mein Fokus liegt auf':
@@ -194,9 +206,9 @@ const EN: Record<string, string> = {
   'E-Mail schreiben an': 'Write an email to',
   'Kostenloses und unverbindliches Erstgespräch': 'Free, no-obligation initial consultation',
   'E-Mail-Adresse *': 'Email address *',
-  'Dein Name': 'Your name',
+  'Ihr Name': 'Your name',
   'Telefonnummer *': 'Phone number *',
-  'Deine Telefonnummer': 'Your phone number',
+  'Ihre Telefonnummer': 'Your phone number',
   Verein: 'Association',
   '(optional)': '(optional)',
   'Ihre Nachricht *': 'Your message *',

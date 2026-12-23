@@ -37,8 +37,9 @@ import { AboutComponent } from './about.component';
               <span class="block text-blue-600 dark:text-blue-400">Gemeinsam läuft’s.</span>
             </h1>
             <p class="mt-6 max-w-2xl text-lg leading-relaxed text-gray-600 dark:text-gray-300">
-              Ich bin Sonja Waldenspuhl, selbstständige Softwareentwicklerin aus Kiel und Informatik-Studentin. Hier zeige
-              ich, was ich kann, welche Leistungen ich anbiete und welche Projekte daraus entstehen.
+              Als Softwareentwicklerin aus Kiel berate ich Unternehmen und Vereine, entwickle ihre
+              Website oder Software und betreue sie auch danach. Sie bekommen alles aus einer Hand und
+              müssen sich um die Technik nicht mehr kümmern.
             </p>
           </div>
         </section>
@@ -58,11 +59,11 @@ export class AboutPageComponent implements OnInit {
   ) {}
 
   ngOnInit(): void {
-    this.titleService.setTitle('Sonja Waldenspuhl | Softwareentwicklung & digitale Lösungen');
+    this.titleService.setTitle('Sonja Waldenspuhl | Softwareentwicklung aus Kiel');
     this.metaService.updateTag({
       name: 'description',
       content:
-        'Sonja Waldenspuhl: Softwareentwicklerin aus Kiel. Fähigkeiten, Leistungen und ausgewählte digitale Projekte.',
+        'Ihre Idee. Mein Code. Gemeinsam läuft’s. Beratung, Websites und Software aus einer Hand, persönlich aus Kiel.',
     });
   }
 }
