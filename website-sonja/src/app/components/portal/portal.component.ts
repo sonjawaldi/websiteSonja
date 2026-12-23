@@ -1,12 +1,13 @@
 import { Component, OnInit } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { RouterLink } from '@angular/router';
+import { LogoComponent } from '../logo/logo.component';
 import { HomeOfferDialogComponent } from '../home/home-offer-dialog.component';
 
 @Component({
   selector: 'app-portal',
   standalone: true,
-  imports: [RouterLink, HomeOfferDialogComponent],
+  imports: [LogoComponent, RouterLink, HomeOfferDialogComponent],
   templateUrl: './portal.component.html',
 })
 export class PortalComponent implements OnInit {
