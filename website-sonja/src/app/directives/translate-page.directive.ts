@@ -93,25 +93,21 @@ const EN: Record<string, string> = {
   Wartung: 'Maintenance',
   'Langfristige Betreuung und zuverlässiger Support.':
     'Long-term maintenance and reliable support.',
-  'Wie aus persönlicher Erfahrung eine hilfreiche digitale Lösung für Betroffene und Vereine entsteht.':
-    'How personal experience becomes a helpful digital solution for people affected and associations.',
+  'Wie aus eigener Erfahrung eine digitale Lösung entsteht, die anderen hilft.':
+    'How personal experience becomes a digital solution that helps others.',
   Praxisbeispiel: 'Case study',
   'Von Betroffenen für Betroffene': 'By people affected, for people affected',
-  'Das Portal macht Informationen rund um Phenylketonurie leichter zugänglich und bereitet komplexe Inhalte verständlich auf. Meine eigene PKU-Erfahrung fließt direkt in Konzeption und Bedienung ein.':
-    'The portal makes information about phenylketonuria easier to access and presents complex topics clearly. My own experience with PKU directly informs its concept and usability.',
+  'Das Portal macht Informationen rund um Phenylketonurie leichter zugänglich und bereitet komplexe Inhalte verständlich auf. Ich lebe selbst seit meiner Geburt mit PKU und weiß deshalb genau, worauf es dabei ankommt.':
+    'The portal makes information about phenylketonuria easier to access and presents complex topics clearly. I have lived with PKU since birth myself, so I know exactly what matters.',
   'Für Betroffene': 'For people affected',
   'Verständliche Informationen und einfache Nutzung': 'Clear information and easy use',
   'Für Vereine': 'For associations',
   'Digitales Wissen zugänglich vermitteln': 'Make digital knowledge accessible',
   'Projekt entdecken': 'Explore project',
   'Warum mir Vereinsarbeit am Herzen liegt': 'Why association work matters to me',
-  'Ich lebe seit meiner Geburt mit Phenylketonurie, kurz PKU, einer seltenen Stoffwechselerkrankung. Im Verein habe ich Menschen getroffen, die genau wussten, wie sich das anfühlt, und Freundschaften fürs Leben gefunden.':
-    'I have lived with phenylketonuria, or PKU, a rare metabolic condition, since birth. In our association I met people who knew exactly what it feels like, and found friends for life.',
-  'Deshalb gibt es Vereinleicht: Technik soll Vereinen Zeit sparen, damit mehr davon für die Menschen bleibt.':
-    'That is why Vereinleicht exists: technology should save associations time, so that more of it is left for people.',
-  'Meine ganze Geschichte auf Vereinleicht lesen': 'Read my full story on Vereinleicht',
   'für Vereine': 'for associations',
   'Softwareentwicklerin & Informatik-Studentin': 'Software developer & computer science student',
+  'Unternehmen oder Verein': 'Company or association',
   'Moin, ich bin Sonja': 'Hi, I’m Sonja',
   'Ich liebe es, Software und Websites zu entwickeln und dabei zuzusehen, wie aus einer Idee Schritt für Schritt etwas Fertiges wird.':
     'I love developing software and websites and watching an idea turn into something finished, step by step.',

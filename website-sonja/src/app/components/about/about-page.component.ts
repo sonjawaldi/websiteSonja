@@ -59,11 +59,11 @@ export class AboutPageComponent implements OnInit {
   ) {}
 
   ngOnInit(): void {
-    this.titleService.setTitle('Sonja Waldenspuhl | Softwareentwicklung & digitale Lösungen');
+    this.titleService.setTitle('Sonja Waldenspuhl | Softwareentwicklung aus Kiel');
     this.metaService.updateTag({
       name: 'description',
       content:
-        'Sonja Waldenspuhl: Softwareentwicklerin aus Kiel. Fähigkeiten, Leistungen und ausgewählte digitale Projekte.',
+        'Ihre Idee. Mein Code. Gemeinsam läuft’s. Beratung, Websites und Software aus einer Hand, persönlich aus Kiel.',
     });
   }
 }
