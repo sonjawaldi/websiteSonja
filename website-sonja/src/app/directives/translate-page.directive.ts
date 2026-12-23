@@ -115,8 +115,8 @@ const EN: Record<string, string> = {
   'Softwareentwicklerin & Informatik-Studentin': 'Software developer & computer science student',
   'Als selbstständige Softwareentwicklerin entwickle ich mit Kielstack Websites und Software für Unternehmen und unterstütze mit Vereinleicht Vereine dabei, ihre wichtige Arbeit digital sichtbar und leicht zugänglich zu machen. Mein Fokus liegt auf verständlichen, zuverlässigen Lösungen – bezahlbar, einfach zu pflegen und ohne unnötigen Fachjargon.':
     'As a self-employed software developer, I build websites and software for businesses with Kielstack and, with Vereinleicht, help associations make their important work visible and easily accessible online. I focus on clear, reliable solutions – affordable, easy to maintain and without unnecessary jargon.',
-  'Ich bin Sonja Waldenspuhl, selbstständige Softwareentwicklerin aus Kiel und Informatik-Studentin. Hier zeige ich, was ich kann, welche Leistungen ich anbiete und welche Projekte daraus entstehen.':
-    'I am Sonja Waldenspuhl, a self-employed software developer from Kiel and computer science student. Here I show what I can do, the services I offer and the projects that come out of them.',
+  'Moin, ich bin Sonja, selbstständige Softwareentwicklerin aus Kiel. Ich berate Unternehmen und Vereine, entwickle ihre Website oder Software und betreue sie auch danach. Sie bekommen alles aus einer Hand und müssen sich um die Technik nicht mehr kümmern.':
+    'Hi, I’m Sonja, a freelance software developer from Kiel. I advise businesses and associations, build their website or software and keep supporting them afterwards. You get everything from a single source and no longer have to worry about the technology.',
   'Hallo, ich bin': 'Hello, I am',
   'Jahre alt, studiere Informatik an der CAU Kiel und arbeite selbstständig als Softwareentwicklerin.':
     'years old, study computer science at Kiel University and work as a self-employed software developer.',
