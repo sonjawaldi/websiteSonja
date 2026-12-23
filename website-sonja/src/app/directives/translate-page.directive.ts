@@ -250,7 +250,7 @@ const EN: Record<string, string> = {
   'Zuständig ist die Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen (MLBF AöR). Informationen und das Kontaktformular für Verbraucherinnen und Verbraucher finden Sie auf der':
     'The competent authority is the Market Surveillance Authority of the German Federal States for the Accessibility of Products and Services (MLBF). Information and the consumer contact form are available on the',
   'Website der MLBF': 'MLBF website',
-  'Angaben gemäß § 5 TMG': 'Information pursuant to Section 5 TMG',
+  'Angaben gemäß § 5 DDG': 'Information pursuant to Section 5 DDG',
   'Seite nicht gefunden': 'Page not found',
   'Die von Ihnen gesuchte Seite existiert leider nicht oder wurde verschoben.':
     'The page you are looking for does not exist or has been moved.',
