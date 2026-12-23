@@ -25,6 +25,37 @@
         }
       </nav>
 
+      @if (englishEnabled) {
+        <div
+          class="ml-2 flex items-center rounded-xl border border-slate-200/80 bg-slate-100/80 p-1 text-[11px] font-bold dark:border-white/10 dark:bg-white/5"
+          aria-label="Sprache auswählen"
+          role="group"
+        >
+          <button
+            type="button"
+            (click)="languageService.setLanguage('de')"
+            class="rounded-md px-2 py-1"
+            [attr.aria-pressed]="languageService.language() === 'de'"
+            [class.bg-white]="languageService.language() === 'de'"
+            [class.text-blue-600]="languageService.language() === 'de'"
+            [class.dark:bg-gray-700]="languageService.language() === 'de'"
+          >
+            DE
+          </button>
+          <button
+            type="button"
+            (click)="languageService.setLanguage('en')"
+            class="rounded-md px-2 py-1"
+            [attr.aria-pressed]="languageService.language() === 'en'"
+            [class.bg-white]="languageService.language() === 'en'"
+            [class.text-blue-600]="languageService.language() === 'en'"
+            [class.dark:bg-gray-700]="languageService.language() === 'en'"
+          >
+            EN
+          </button>
+        </div>
+      }
+
       <button
         type="button"
         (click)="themeService.toggleDarkMode()"

@@ -2,6 +2,8 @@ import { Component, ElementRef, Input, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { LogoComponent } from '../logo/logo.component';
 import { ThemeService } from '../../services/theme.service';
+import { ENGLISH_ENABLED } from '../../config/feature-flags';
+import { LanguageService } from '../../services/language.service';
 
 @Component({
   selector: 'app-header',
@@ -18,6 +20,8 @@ export class HeaderComponent {
   ] as const;
   private readonly elementRef = inject(ElementRef<HTMLElement>);
   themeService = inject(ThemeService);
+  readonly englishEnabled = ENGLISH_ENABLED;
+  languageService = inject(LanguageService);
   isMenuOpen = false;
 
   toggleMenu() {

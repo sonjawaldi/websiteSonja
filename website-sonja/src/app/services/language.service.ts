@@ -1,5 +1,6 @@
 import { DOCUMENT, isPlatformBrowser } from '@angular/common';
 import { Injectable, PLATFORM_ID, inject, signal } from '@angular/core';
+import { ENGLISH_ENABLED } from '../config/feature-flags';
 
 export type Language = 'de' | 'en';
 
@@ -11,8 +12,8 @@ export class LanguageService {
 
   constructor() {
     if (isPlatformBrowser(this.platformId)) {
-      // Die Seite gibt es nur auf Deutsch: früher gespeicherte Sprachwahl entfernen.
-      localStorage.removeItem('language');
+      const saved = localStorage.getItem('language');
+      if (saved === 'de' || (saved === 'en' && ENGLISH_ENABLED)) this.language.set(saved);
     }
     this.updateDocument();
   }
