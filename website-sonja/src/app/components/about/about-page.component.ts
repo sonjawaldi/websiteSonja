@@ -27,13 +27,14 @@ import { AboutComponent } from './about.component';
           class="relative overflow-hidden bg-white px-6 py-20 dark:bg-black sm:px-12 lg:px-20"
         >
           <div class="relative mx-auto max-w-5xl">
-            <p class="text-xs font-bold uppercase tracking-[0.22em] text-purple-500">
+            <p class="text-xs font-bold uppercase tracking-[0.22em] text-[#0078D4] dark:text-[#00A2FF]">
               Softwareentwicklung aus Kiel
             </p>
             <h1
               class="mt-4 max-w-4xl text-4xl font-black tracking-tight text-gray-900 dark:text-white md:text-6xl"
             >
-              Ich entwickle digitale Lösungen, die Menschen wirklich weiterbringen.
+              Ihre Idee. Mein&nbsp;Code.
+              <span class="block text-blue-600 dark:text-blue-400">Gemeinsam läuft’s.</span>
             </h1>
             <p class="mt-6 max-w-2xl text-lg leading-relaxed text-gray-600 dark:text-gray-300">
               Ich bin Sonja Waldenspuhl, selbstständige Softwareentwicklerin aus Kiel und Informatik-Studentin. Hier zeige
