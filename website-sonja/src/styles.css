@@ -4,15 +4,13 @@
 
 :root {
   --primary-color: #3b82f6;
+  /* h-20 plus 1px Rahmen, siehe header.component.html */
+  --header-height: calc(5rem + 1px);
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5.5rem;
-}
-
-[id] {
-  scroll-margin-top: 5.5rem;
+  scroll-padding-top: var(--header-height);
 }
 
 body {
@@ -61,14 +59,18 @@ app-home main > app-home-contact > section {
   padding-block: clamp(3rem, 7vh, 6rem);
 }
 
-/* Auch die eigenständige Über-mich-Seite richtet jeden Hauptbereich mittig
-   im sichtbaren Platz unterhalb des Headers aus. */
-app-about-page main > app-home-hero > section,
-app-about-page main > app-home-contact > section {
+/* Startseite: Jedes Thema füllt den sichtbaren Bereich unter dem Header und steht darin
+   mittig. Längere Inhalte ziehen den Bereich auf und behalten oben und unten gleich viel Luft. */
+.topic {
   display: flex;
-  min-height: calc(100svh - 5rem);
-  align-items: center;
-  padding-block: clamp(3rem, 7vh, 6rem);
+  min-height: calc(100svh - var(--header-height));
+  flex-direction: column;
+  justify-content: center;
+  padding-block: clamp(2rem, 5svh, 4rem);
+}
+
+.topic > * {
+  width: 100%;
 }
 
 .site-frame {

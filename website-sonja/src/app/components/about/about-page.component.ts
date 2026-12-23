@@ -24,10 +24,12 @@ import { AboutComponent } from './about.component';
       <main id="main-content" tabindex="-1">
         <section
           id="home"
-          class="relative overflow-hidden bg-white px-6 py-20 dark:bg-black sm:px-12 lg:px-20"
+          class="topic relative overflow-hidden bg-white px-6 dark:bg-black sm:px-12 lg:px-20"
         >
           <div class="relative mx-auto max-w-5xl">
-            <p class="text-xs font-bold uppercase tracking-[0.22em] text-[#0078D4] dark:text-[#00A2FF]">
+            <p
+              class="text-xs font-bold uppercase tracking-[0.22em] text-[#0078D4] dark:text-[#00A2FF]"
+            >
               Softwareentwicklung aus Kiel
             </p>
             <h1
@@ -38,8 +40,8 @@ import { AboutComponent } from './about.component';
             </h1>
             <p class="mt-6 max-w-2xl text-lg leading-relaxed text-gray-600 dark:text-gray-300">
               Als Softwareentwicklerin aus Kiel berate ich Unternehmen und Vereine, entwickle ihre
-              Website oder Software und betreue sie auch danach. Sie bekommen alles aus einer Hand und
-              müssen sich um die Technik nicht mehr kümmern.
+              Website oder Software und betreue sie auch danach. Sie bekommen alles aus einer Hand
+              und müssen sich um die Technik nicht mehr kümmern.
             </p>
           </div>
         </section>
