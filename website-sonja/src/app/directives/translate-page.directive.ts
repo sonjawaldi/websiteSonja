@@ -108,6 +108,26 @@ const EN: Record<string, string> = {
   'für Vereine': 'for associations',
   'Softwareentwicklerin & Informatik-Studentin': 'Software developer & computer science student',
   'Unternehmen oder Verein': 'Company or association',
+  'Schwarz auf weiß': 'In black and white',
+  'Angular-Zertifikat': 'Angular certificate',
+  'Angular ist die Technik, mit der ich moderne Websites und Webanwendungen baue.':
+    'Angular is the technology I use to build modern websites and web applications.',
+  'Auf der Bühne': 'On stage',
+  Podiumsdiskussion: 'Panel discussion',
+  'Mit auf dem Podium bei der E.S.PKU-Konferenz 2025.':
+    'On the panel at the 2025 E.S.PKU conference.',
+  'Was ich für Sie übernehme': 'What I take care of for you',
+  'Von der ersten Idee bis zur Betreuung nach dem Start: alles aus einer Hand und verständlich erklärt.':
+    'From the first idea to support after launch: everything from a single source and clearly explained.',
+  'Moderne, barrierearme Websites, die auf jedem Gerät gut aussehen und einfach zu bedienen sind.':
+    'Modern, accessible websites that look good on every device and are easy to use.',
+  'Woran ich arbeite': 'What I am working on',
+  'Meine eigenen Angebote und Projekte, von der Idee bis zum fertigen Produkt.':
+    'My own services and projects, from the idea to the finished product.',
+  'So erreichen Sie mich': 'How to reach me',
+  'Erzählen Sie mir von Ihrer Idee.': 'Tell me about your idea.',
+  'Auch wenn noch nicht alles klar ist: Schreiben Sie mir einfach. Ich melde mich persönlich, und wir finden zusammen den nächsten Schritt.':
+    'Even if not everything is clear yet, just write to me. I will reply personally, and together we will find the next step.',
   'Moin, ich bin Sonja': 'Hi, I’m Sonja',
   'Ich liebe es, Software und Websites zu entwickeln und dabei zuzusehen, wie aus einer Idee Schritt für Schritt etwas Fertiges wird.':
     'I love developing software and websites and watching an idea turn into something finished, step by step.',
@@ -186,9 +206,9 @@ const EN: Record<string, string> = {
   'E-Mail schreiben an': 'Write an email to',
   'Kostenloses und unverbindliches Erstgespräch': 'Free, no-obligation initial consultation',
   'E-Mail-Adresse *': 'Email address *',
-  'Dein Name': 'Your name',
+  'Ihr Name': 'Your name',
   'Telefonnummer *': 'Phone number *',
-  'Deine Telefonnummer': 'Your phone number',
+  'Ihre Telefonnummer': 'Your phone number',
   Verein: 'Association',
   '(optional)': '(optional)',
   'Ihre Nachricht *': 'Your message *',
