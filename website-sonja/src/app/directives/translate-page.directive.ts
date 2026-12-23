@@ -113,20 +113,17 @@ const EN: Record<string, string> = {
     'That is exactly why I want my work to support associations and organisations in this field, so energy otherwise spent on cumbersome technology or outdated systems can go where it belongs: to the people who need this community.',
   'für Vereine': 'for associations',
   'Softwareentwicklerin & Informatik-Studentin': 'Software developer & computer science student',
-  'Als selbstständige Softwareentwicklerin entwickle ich mit Kielstack Websites und Software für Unternehmen und unterstütze mit Vereinleicht Vereine dabei, ihre wichtige Arbeit digital sichtbar und leicht zugänglich zu machen. Mein Fokus liegt auf verständlichen, zuverlässigen Lösungen – bezahlbar, einfach zu pflegen und ohne unnötigen Fachjargon.':
-    'As a self-employed software developer, I build websites and software for businesses with Kielstack and, with Vereinleicht, help associations make their important work visible and easily accessible online. I focus on clear, reliable solutions – affordable, easy to maintain and without unnecessary jargon.',
+  'Moin, ich bin Sonja': 'Hi, I’m Sonja',
+  'Ich liebe es, Software und Websites zu entwickeln und dabei zuzusehen, wie aus einer Idee Schritt für Schritt etwas Fertiges wird.':
+    'I love developing software and websites and watching an idea turn into something finished, step by step.',
+  'Gelernt habe ich das nicht nur im Informatikstudium an der CAU Kiel, sondern auch in der Praxis: Vier Jahre lang habe ich als Werkstudentin bei REWE Digital Software entwickelt.':
+    'I learned this not only in my computer science degree at Kiel University but also on the job: for four years I developed software as a working student at REWE Digital.',
+  'Früher brauchte man für vieles ein ganzes Team. Mit KI schaffe ich das heute allein und deutlich schneller. Damit das Ergebnis auch wirklich gut wird, braucht es aber jemanden, der Software und Architektur versteht. Genau diese Verbindung bekommen Sie bei mir: mit Kielstack für Unternehmen und mit Vereinleicht für Vereine.':
+    'Many things used to take a whole team. With AI, I can now do them on my own and much faster. But for the result to be really good, it takes someone who understands software and architecture. That is exactly the combination you get with me: with Kielstack for businesses and with Vereinleicht for associations.',
+  'Wenn ich nicht entwickle, singe ich gern. Zu Hause warten zwei Katzen und ein Hund, gefühlt also ein ganzer Zoo.':
+    'When I am not coding, I love to sing. Two cats and a dog are waiting at home, so it feels like a whole zoo.',
   'Moin, ich bin Sonja, selbstständige Softwareentwicklerin aus Kiel. Ich berate Unternehmen und Vereine, entwickle ihre Website oder Software und betreue sie auch danach. Sie bekommen alles aus einer Hand und müssen sich um die Technik nicht mehr kümmern.':
     'Hi, I’m Sonja, a freelance software developer from Kiel. I advise businesses and associations, build their website or software and keep supporting them afterwards. You get everything from a single source and no longer have to worry about the technology.',
-  'Hallo, ich bin': 'Hello, I am',
-  'Jahre alt, studiere Informatik an der CAU Kiel und arbeite selbstständig als Softwareentwicklerin.':
-    'years old, study computer science at Kiel University and work as a self-employed software developer.',
-  'Ich mag klare, nutzerfreundliche Lösungen – ob im Studium, im Job oder in eigenen Projekten. Technik soll Menschen helfen und Spaß machen. In meiner Freizeit singe ich gern und tanke dabei neue Energie und Inspiration.':
-    'I like clear, user-friendly solutions – whether at university, at work or in my own projects. Technology should help people and be enjoyable. In my free time, I love singing and find new energy and inspiration in it.',
-  'Ich engagiere mich ehrenamtlich – unter anderem habe ich an einer':
-    'I volunteer as well – among other things, I took part in an',
-  'Podiumsdiskussion der ESPKU': 'ESPKU panel discussion',
-  'teilgenommen und bin Mitglied der Fachschaft Informatik.':
-    'and I am a member of the computer science student council.',
   'Als Softwareentwicklerin unterstütze ich Vereine dabei, ihre':
     'As a software developer, I help associations make their',
   'wichtige Arbeit digital sichtbar und leicht zugänglich zu machen. Mein Fokus liegt auf':

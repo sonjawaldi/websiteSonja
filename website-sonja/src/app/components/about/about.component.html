@@ -51,34 +51,28 @@
                 <div class="h-px flex-grow bg-gray-100 dark:bg-white/5"></div>
               </div>
               <h2 class="text-lg md:text-xl font-bold text-gray-900 dark:text-white leading-tight">
-                Softwareentwicklerin & Informatik-Studentin
+                Moin, ich bin Sonja
               </h2>
             </div>
             <div class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed space-y-5">
               <p>
-                Hallo, ich bin
-                <span class="text-gray-900 dark:text-white font-semibold">Sonja Waldenspuhl</span>.
-                Ich bin {{ age }} Jahre alt, studiere Informatik an der CAU Kiel und arbeite selbstständig als Softwareentwicklerin.
+                Ich liebe es, Software und Websites zu entwickeln und dabei zuzusehen, wie aus einer
+                Idee Schritt für Schritt etwas Fertiges wird.
               </p>
               <p>
-                Ich mag klare, nutzerfreundliche Lösungen – ob im Studium, im Job oder in eigenen
-                Projekten. Technik soll Menschen helfen und Spaß machen. In meiner Freizeit singe
-                ich gern und tanke dabei neue Energie und Inspiration.
+                Gelernt habe ich das nicht nur im Informatikstudium an der CAU Kiel, sondern auch in
+                der Praxis: Vier Jahre lang habe ich als Werkstudentin bei REWE Digital Software
+                entwickelt.
               </p>
               <p>
-                Ich engagiere mich ehrenamtlich – unter anderem habe ich an einer
-                <button
-                  type="button"
-                  class="text-blue-500 underline decoration-blue-500/40 underline-offset-4 transition-colors hover:text-blue-600 dark:hover:text-blue-300"
-                  aria-haspopup="dialog"
-                  (click)="openPodiumsdiskussion($event)"
-                >
-                  Podiumsdiskussion der ESPKU
-                </button>
-                teilgenommen und bin Mitglied der Fachschaft Informatik.
+                Früher brauchte man für vieles ein ganzes Team. Mit KI schaffe ich das heute allein
+                und deutlich schneller. Damit das Ergebnis auch wirklich gut wird, braucht es aber
+                jemanden, der Software und Architektur versteht. Genau diese Verbindung bekommen Sie
+                bei mir: mit Kielstack für Unternehmen und mit Vereinleicht für Vereine.
               </p>
               <p>
-                Als selbstständige Softwareentwicklerin entwickle ich mit Kielstack Websites und Software für Unternehmen und unterstütze mit Vereinleicht Vereine dabei, ihre wichtige Arbeit digital sichtbar und leicht zugänglich zu machen. Mein Fokus liegt auf verständlichen, zuverlässigen Lösungen – bezahlbar, einfach zu pflegen und ohne unnötigen Fachjargon.
+                Wenn ich nicht entwickle, singe ich gern. Zu Hause warten zwei Katzen und ein Hund,
+                gefühlt also ein ganzer Zoo.
               </p>
             </div>
           </div>
@@ -489,41 +483,3 @@
     </div>
   </div>
 </section>
-
-@if (showPodiumsdiskussion) {
-  <div
-    id="podiumsdiskussion-dialog"
-    class="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="podiumsdiskussion-title"
-    (mousedown)="closeFromBackdrop($event)"
-    (keydown.tab)="trapDialogFocus($event)"
-  >
-    <div class="relative max-h-[92vh] w-full max-w-5xl">
-      <h2 id="podiumsdiskussion-title" class="sr-only">Podiumsdiskussion der ESPKU</h2>
-      <button
-        type="button"
-        class="absolute -right-2 -top-2 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-white text-2xl text-gray-900 shadow-lg transition-transform hover:scale-105"
-        aria-label="Ansicht schließen"
-        (click)="closePodiumsdiskussion()"
-      >
-        &times;
-      </button>
-      <div class="relative overflow-hidden rounded-2xl bg-gray-950 shadow-2xl select-none">
-        <img
-          src="es_pku_podiumsdiskussion_dig_pku.jpg"
-          alt="Podiumsdiskussion der ESPKU"
-          class="mx-auto max-h-[92vh] max-w-full object-contain pointer-events-none"
-          draggable="false"
-          (contextmenu)="$event.preventDefault()"
-        />
-        <div
-          class="absolute inset-0"
-          aria-hidden="true"
-          (contextmenu)="$event.preventDefault()"
-        ></div>
-      </div>
-    </div>
-  </div>
-}
