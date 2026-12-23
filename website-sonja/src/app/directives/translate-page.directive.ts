@@ -122,8 +122,8 @@ const EN: Record<string, string> = {
     'Many things used to take a whole team. With AI, I can now do them on my own and much faster. But for the result to be really good, it takes someone who understands software and architecture. That is exactly the combination you get with me: with Kielstack for businesses and with Vereinleicht for associations.',
   'Wenn ich nicht entwickle, singe ich gern. Zu Hause warten zwei Katzen und ein Hund, gefühlt also ein ganzer Zoo.':
     'When I am not coding, I love to sing. Two cats and a dog are waiting at home, so it feels like a whole zoo.',
-  'Moin, ich bin Sonja, selbstständige Softwareentwicklerin aus Kiel. Ich berate Unternehmen und Vereine, entwickle ihre Website oder Software und betreue sie auch danach. Sie bekommen alles aus einer Hand und müssen sich um die Technik nicht mehr kümmern.':
-    'Hi, I’m Sonja, a freelance software developer from Kiel. I advise businesses and associations, build their website or software and keep supporting them afterwards. You get everything from a single source and no longer have to worry about the technology.',
+  'Als Softwareentwicklerin aus Kiel berate ich Unternehmen und Vereine, entwickle ihre Website oder Software und betreue sie auch danach. Sie bekommen alles aus einer Hand und müssen sich um die Technik nicht mehr kümmern.':
+    'As a software developer from Kiel, I advise businesses and associations, build their website or software and keep supporting them afterwards. You get everything from a single source and no longer have to worry about the technology.',
   'Als Softwareentwicklerin unterstütze ich Vereine dabei, ihre':
     'As a software developer, I help associations make their',
   'wichtige Arbeit digital sichtbar und leicht zugänglich zu machen. Mein Fokus liegt auf':

@@ -37,9 +37,9 @@ import { AboutComponent } from './about.component';
               <span class="block text-blue-600 dark:text-blue-400">Gemeinsam läuft’s.</span>
             </h1>
             <p class="mt-6 max-w-2xl text-lg leading-relaxed text-gray-600 dark:text-gray-300">
-              Moin, ich bin Sonja, selbstständige Softwareentwicklerin aus Kiel. Ich berate Unternehmen
-              und Vereine, entwickle ihre Website oder Software und betreue sie auch danach. Sie
-              bekommen alles aus einer Hand und müssen sich um die Technik nicht mehr kümmern.
+              Als Softwareentwicklerin aus Kiel berate ich Unternehmen und Vereine, entwickle ihre
+              Website oder Software und betreue sie auch danach. Sie bekommen alles aus einer Hand und
+              müssen sich um die Technik nicht mehr kümmern.
             </p>
           </div>
         </section>
