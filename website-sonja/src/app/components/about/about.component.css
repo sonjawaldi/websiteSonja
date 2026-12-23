@@ -10,7 +10,7 @@
 }
 
 .about-page-section {
-  min-height: calc(100svh - 6rem);
+  min-height: calc(100svh - 5rem);
   padding-block: clamp(3rem, 7vh, 6rem);
 }
 
