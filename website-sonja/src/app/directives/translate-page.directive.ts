@@ -214,7 +214,9 @@ const EN: Record<string, string> = {
   'Nachricht muss mindestens 10 Zeichen lang sein.': 'Message must be at least 10 characters long.',
   'Vielen Dank für Ihre Nachricht. Ich melde mich zeitnah bei Ihnen.':
     'Thank you for your message. I will get back to you shortly.',
-  'Digitale Lösungen speziell für Vereine': 'Digital solutions for associations',
+  'Ihre Idee. Mein Code.': 'Your idea. My code.',
+  'Ihre Idee. Mein\u00a0Code.': 'Your idea. My code.',
+  'Gemeinsam wird’s\u00a0was.': 'Together, we make it happen.',
   Impressum: 'Legal notice',
   'Alle Rechte vorbehalten.': 'All rights reserved.',
   Barrierefreiheit: 'Accessibility',

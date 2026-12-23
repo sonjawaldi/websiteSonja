@@ -33,7 +33,8 @@ import { AboutComponent } from './about.component';
             <h1
               class="mt-4 max-w-4xl text-4xl font-black tracking-tight text-gray-900 dark:text-white md:text-6xl"
             >
-              Ich entwickle digitale Lösungen, die Menschen wirklich weiterbringen.
+              Ihre Idee. Mein&nbsp;Code.
+              <span class="block text-blue-600 dark:text-blue-400">Gemeinsam wird’s&nbsp;was.</span>
             </h1>
             <p class="mt-6 max-w-2xl text-lg leading-relaxed text-gray-600 dark:text-gray-300">
               Ich bin Sonja Waldenspuhl, selbstständige Softwareentwicklerin aus Kiel und Informatik-Studentin. Hier zeige
