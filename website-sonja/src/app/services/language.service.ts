@@ -11,8 +11,8 @@ export class LanguageService {
 
   constructor() {
     if (isPlatformBrowser(this.platformId)) {
-      const saved = localStorage.getItem('language');
-      if (saved === 'de' || saved === 'en') this.language.set(saved);
+      // Die Seite gibt es nur auf Deutsch: früher gespeicherte Sprachwahl entfernen.
+      localStorage.removeItem('language');
     }
     this.updateDocument();
   }
