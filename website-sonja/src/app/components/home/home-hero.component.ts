@@ -6,7 +6,7 @@ import { RouterLink } from '@angular/router';
   standalone: true,
   imports: [RouterLink],
   template: `
-    <section id="home" class="relative flex min-h-[calc(100svh-6rem)] items-center overflow-hidden">
+    <section id="home" class="relative flex min-h-[calc(100svh-5rem)] items-center overflow-hidden">
       <div
         class="container relative z-10 mx-auto w-full px-6 py-12 text-center sm:px-12 md:py-16 lg:px-20"
       >
