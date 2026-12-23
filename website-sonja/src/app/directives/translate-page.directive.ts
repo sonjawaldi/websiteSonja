@@ -114,8 +114,8 @@ const EN: Record<string, string> = {
     'Angular is the technology I use to build modern websites and web applications.',
   'Auf der Bühne': 'On stage',
   Podiumsdiskussion: 'Panel discussion',
-  'Mit auf dem Podium bei der E.S.PKU-Konferenz 2025.':
-    'On the panel at the 2025 E.S.PKU conference.',
+  'Bei der E.S.PKU-Konferenz 2025 saß ich mit auf dem Podium und wurde interviewt.':
+    'I sat on the panel at the 2025 E.S.PKU conference and was interviewed.',
   'Was ich für Sie übernehme': 'What I take care of for you',
   'Von der ersten Idee bis zur Betreuung nach dem Start: alles aus einer Hand und verständlich erklärt.':
     'From the first idea to support after launch: everything from a single source and clearly explained.',
