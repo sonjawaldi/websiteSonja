@@ -105,12 +105,11 @@ const EN: Record<string, string> = {
   'Digitales Wissen zugänglich vermitteln': 'Make digital knowledge accessible',
   'Projekt entdecken': 'Explore project',
   'Warum mir Vereinsarbeit am Herzen liegt': 'Why association work matters to me',
-  'Ich lebe seit meiner Geburt mit Phenylketonurie – einer seltenen Stoffwechselerkrankung, die den Alltag oft kompliziert macht, auch wenn man von außen nichts sieht. Es gibt Phasen, in denen man sich mit einer seltenen Erkrankung allein fühlt: wenn Ärzte die Krankheit kaum kennen, wenn Standardlösungen nicht passen oder wenn niemand in der Nähe genau weiß, wie es sich anfühlt.':
-    'I have lived with phenylketonuria since birth – a rare metabolic condition that often complicates daily life, even though it is invisible to others. There are times when living with a rare disease can feel lonely: when doctors barely know the condition, standard solutions do not fit, or nobody nearby truly understands what it feels like.',
-  'Was mir in diesen Momenten am meisten geholfen hat, war die Gemeinschaft. Der Austausch mit anderen Betroffenen und das Gefühl, verstanden zu werden, ohne alles erklären zu müssen, haben mir gezeigt, wie wichtig Vereine und Selbsthilfegruppen für Menschen mit seltenen Erkrankungen sind. Ein guter Verein ist mehr als eine Organisation. Er kann ein Anker sein, wenn andere Anker fehlen.':
-    'What helped me most in those moments was community. Connecting with others affected and feeling understood without having to explain everything showed me how important associations and support groups are for people with rare diseases. A good association is more than an organisation. It can be an anchor when other anchors are missing.',
-  'Genau deshalb möchte ich Vereine und Organisationen in diesem Bereich mit meiner Arbeit unterstützen. Damit die Energie, die sonst in umständliche Technik oder veraltete Systeme fließt, wieder dort ankommt, wo sie hingehört: bei den Menschen, die diese Gemeinschaft brauchen.':
-    'That is exactly why I want my work to support associations and organisations in this field, so energy otherwise spent on cumbersome technology or outdated systems can go where it belongs: to the people who need this community.',
+  'Ich lebe seit meiner Geburt mit Phenylketonurie, kurz PKU, einer seltenen Stoffwechselerkrankung. Im Verein habe ich Menschen getroffen, die genau wussten, wie sich das anfühlt, und Freundschaften fürs Leben gefunden.':
+    'I have lived with phenylketonuria, or PKU, a rare metabolic condition, since birth. In our association I met people who knew exactly what it feels like, and found friends for life.',
+  'Deshalb gibt es Vereinleicht: Technik soll Vereinen Zeit sparen, damit mehr davon für die Menschen bleibt.':
+    'That is why Vereinleicht exists: technology should save associations time, so that more of it is left for people.',
+  'Meine ganze Geschichte auf Vereinleicht lesen': 'Read my full story on Vereinleicht',
   'für Vereine': 'for associations',
   'Softwareentwicklerin & Informatik-Studentin': 'Software developer & computer science student',
   'Moin, ich bin Sonja': 'Hi, I’m Sonja',
