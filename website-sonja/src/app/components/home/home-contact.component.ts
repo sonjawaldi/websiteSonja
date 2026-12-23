@@ -11,10 +11,7 @@ import type { ContactPrefill } from './home-challenges.component';
   standalone: true,
   imports: [ContactFormComponent],
   template: `
-    <section
-      id="contact"
-      class="bg-white py-16 transition-colors duration-300 dark:bg-black md:py-20"
-    >
+    <section id="contact" class="topic bg-white transition-colors duration-300 dark:bg-black">
       <div class="container mx-auto px-6 sm:px-12 lg:px-20">
         <div
           class="relative mx-auto max-w-5xl overflow-hidden rounded-[2rem] bg-gradient-to-br from-blue-600 via-indigo-700 to-purple-800 shadow-[0_24px_70px_rgba(37,99,235,0.25)] dark:from-blue-950 dark:via-indigo-950 dark:to-purple-950"

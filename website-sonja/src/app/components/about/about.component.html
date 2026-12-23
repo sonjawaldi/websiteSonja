@@ -1,4 +1,4 @@
-<section class="py-8 bg-white dark:bg-black transition-colors duration-300 overflow-hidden">
+<section class="bg-white dark:bg-black transition-colors duration-300 overflow-hidden">
   <div class="container mx-auto px-6 sm:px-12 lg:px-20 relative">
     <!-- Dekorative Hintergrund-Elemente -->
     <div
@@ -8,83 +8,85 @@
       class="absolute -bottom-12 -right-24 w-96 h-96 bg-purple-600/10 blur-[120px] rounded-full pointer-events-none"
     ></div>
 
-    <div
-      id="about"
-      class="about-page-section mx-auto grid max-w-5xl grid-cols-1 items-center gap-6 scroll-mt-24 lg:grid-cols-12 lg:gap-10"
-    >
-      <!-- Bild-Spalte -->
-      <div class="lg:col-span-5 order-2 lg:order-1 relative">
-        <div class="relative group">
-          <!-- Haupt-Bild-Container -->
-          <div
-            class="relative z-10 aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border border-gray-200 dark:border-white/10 bg-gray-50 dark:bg-gray-900"
-          >
+    <div id="about" class="topic mx-auto max-w-5xl">
+      <div class="grid grid-cols-1 items-center gap-6 lg:grid-cols-12 lg:gap-10">
+        <!-- Bild-Spalte -->
+        <div class="lg:col-span-5 order-2 lg:order-1 relative">
+          <div class="relative group">
+            <!-- Haupt-Bild-Container -->
             <div
-              class="absolute inset-0 bg-gradient-to-tr from-blue-600/20 to-purple-600/20 mix-blend-overlay"
+              class="relative z-10 aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border border-gray-200 dark:border-white/10 bg-gray-50 dark:bg-gray-900"
+            >
+              <div
+                class="absolute inset-0 bg-gradient-to-tr from-blue-600/20 to-purple-600/20 mix-blend-overlay"
+              ></div>
+              <!-- Profilbild -->
+              <img src="sonja.jpeg" alt="Sonja Waldenspuhl" class="w-full h-full object-cover" />
+            </div>
+
+            <!-- Dekorative Rahmen -->
+            <div
+              class="absolute -bottom-6 -right-6 w-full h-full border-2 border-blue-600/20 rounded-3xl -z-0 group-hover:border-blue-600/40 transition-colors duration-500"
             ></div>
-            <!-- Profilbild -->
-            <img src="sonja.jpeg" alt="Sonja Waldenspuhl" class="w-full h-full object-cover" />
+            <div
+              class="absolute -top-6 -left-6 w-32 h-32 bg-blue-500/10 blur-3xl rounded-full -z-0"
+            ></div>
           </div>
-
-          <!-- Dekorative Rahmen -->
-          <div
-            class="absolute -bottom-6 -right-6 w-full h-full border-2 border-blue-600/20 rounded-3xl -z-0 group-hover:border-blue-600/40 transition-colors duration-500"
-          ></div>
-          <div
-            class="absolute -top-6 -left-6 w-32 h-32 bg-blue-500/10 blur-3xl rounded-full -z-0"
-          ></div>
         </div>
-      </div>
 
-      <!-- Text-Spalte -->
-      <div class="lg:col-span-7 order-1 lg:order-2">
-        <div class="relative mb-8">
-          <!-- Glassmorphism Card für den Text -->
-          <div
-            class="relative z-10 bg-gray-50/50 dark:bg-white/[0.01] border border-gray-100 dark:border-white/[0.03] p-5 rounded-2xl backdrop-blur-sm"
-          >
-            <div class="mb-6">
-              <div class="flex items-center gap-3 mb-3">
-                <span class="text-[10px] font-bold tracking-[0.2em] text-blue-500/60 uppercase">
-                  Über mich
-                </span>
-                <div class="h-px flex-grow bg-gray-100 dark:bg-white/5"></div>
+        <!-- Text-Spalte -->
+        <div class="lg:col-span-7 order-1 lg:order-2">
+          <div class="relative">
+            <!-- Glassmorphism Card für den Text -->
+            <div
+              class="relative z-10 bg-gray-50/50 dark:bg-white/[0.01] border border-gray-100 dark:border-white/[0.03] p-5 rounded-2xl backdrop-blur-sm"
+            >
+              <div class="mb-6">
+                <div class="flex items-center gap-3 mb-3">
+                  <span class="text-[10px] font-bold tracking-[0.2em] text-blue-500/60 uppercase">
+                    Über mich
+                  </span>
+                  <div class="h-px flex-grow bg-gray-100 dark:bg-white/5"></div>
+                </div>
+                <h2
+                  class="text-lg md:text-xl font-bold text-gray-900 dark:text-white leading-tight"
+                >
+                  Moin, ich bin Sonja
+                </h2>
               </div>
-              <h2 class="text-lg md:text-xl font-bold text-gray-900 dark:text-white leading-tight">
-                Moin, ich bin Sonja
-              </h2>
+              <div class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed space-y-5">
+                <p>
+                  Ich liebe es, Software und Websites zu entwickeln und dabei zuzusehen, wie aus
+                  einer Idee Schritt für Schritt etwas Fertiges wird.
+                </p>
+                <p>
+                  Gelernt habe ich das nicht nur im Informatikstudium an der CAU Kiel, sondern auch
+                  in der Praxis: Vier Jahre lang habe ich als Werkstudentin bei REWE Digital
+                  Software entwickelt.
+                </p>
+                <p>
+                  Früher brauchte man für vieles ein ganzes Team. Mit KI schaffe ich das heute
+                  allein und deutlich schneller. Damit das Ergebnis auch wirklich gut wird, braucht
+                  es aber jemanden, der Software und Architektur versteht. Genau diese Verbindung
+                  bekommen Sie bei mir: mit Kielstack für Unternehmen und mit Vereinleicht für
+                  Vereine.
+                </p>
+                <p>
+                  Wenn ich nicht entwickle, singe ich gern. Zu Hause warten zwei Katzen und ein
+                  Hund, gefühlt also ein ganzer Zoo.
+                </p>
+              </div>
             </div>
-            <div class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed space-y-5">
-              <p>
-                Ich liebe es, Software und Websites zu entwickeln und dabei zuzusehen, wie aus einer
-                Idee Schritt für Schritt etwas Fertiges wird.
-              </p>
-              <p>
-                Gelernt habe ich das nicht nur im Informatikstudium an der CAU Kiel, sondern auch in
-                der Praxis: Vier Jahre lang habe ich als Werkstudentin bei REWE Digital Software
-                entwickelt.
-              </p>
-              <p>
-                Früher brauchte man für vieles ein ganzes Team. Mit KI schaffe ich das heute allein
-                und deutlich schneller. Damit das Ergebnis auch wirklich gut wird, braucht es aber
-                jemanden, der Software und Architektur versteht. Genau diese Verbindung bekommen Sie
-                bei mir: mit Kielstack für Unternehmen und mit Vereinleicht für Vereine.
-              </p>
-              <p>
-                Wenn ich nicht entwickle, singe ich gern. Zu Hause warten zwei Katzen und ein Hund,
-                gefühlt also ein ganzer Zoo.
-              </p>
-            </div>
+            <!-- Akzent-Glow hinter der Card -->
+            <div
+              class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-blue-600/5 blur-[80px] -z-0"
+            ></div>
           </div>
-          <!-- Akzent-Glow hinter der Card -->
-          <div
-            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-blue-600/5 blur-[80px] -z-0"
-          ></div>
         </div>
       </div>
     </div>
 
-    <div id="skills" class="about-page-section mx-auto max-w-5xl scroll-mt-24">
+    <div id="skills" class="topic mx-auto max-w-5xl">
       <div>
         <div class="flex items-center gap-3 mb-6">
           <span class="text-[10px] font-bold tracking-[0.2em] text-blue-500/60 uppercase">
@@ -331,13 +333,13 @@
         </div>
       </div>
 
-      <div class="mx-auto mt-12 max-w-5xl md:mt-20">
+      <div class="mx-auto mt-20 max-w-5xl md:mt-28">
         <app-credentials></app-credentials>
       </div>
     </div>
 
     <!-- Team Sektion -->
-    <div id="team" class="about-page-section mx-auto max-w-5xl scroll-mt-24">
+    <div id="team" class="topic mx-auto max-w-5xl">
       <div class="flex items-center gap-3 mb-8">
         <span class="text-[10px] font-bold tracking-[0.2em] text-blue-500/60 uppercase">
           Mein Team
